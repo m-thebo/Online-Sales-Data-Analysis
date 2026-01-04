@@ -21,7 +21,7 @@ A comprehensive Data Engineering, Analysis and Business Intelligence project ana
 - [Results & Visualizations](#results--visualizations)
 - [Business Recommendations](#business-recommendations)
 - [Future Enhancements](#future-enhancements)
-- [Contact](#contact)
+
 
 ---
 
